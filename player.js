@@ -108,7 +108,7 @@ player.prototype.load = function( load_image )
 						{
 							return {
 								_id: 'default',
-								image: 'default'
+								image: 'default.png'
 							};
 						}
 						else
